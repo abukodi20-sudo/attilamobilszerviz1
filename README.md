@@ -1,1 +1,0 @@
-# attilamobilszerviz1
